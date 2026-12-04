@@ -77,6 +77,4 @@ No total são 7.560 execuções e cerca de 27 milhões de decisões.
 - Contra quedas de enlace, a janela de retransmissão (timeout × tentativas) precisa ser maior que a queda.
 - Com perturbações combinadas no nível severo ou extremo, nenhuma das configurações testadas mantém os alarmes não detectados perto da referência.
 
-## Limitações
 
-A emulação trabalha com mensagens, não com pacotes. Sobre TCP, uma perda vira atraso e a ordem é preservada, então o modelo representa melhor quedas de conexão e reconexões. Não há broker real, e o operador é um modelo simples, não calibrado com pessoas.
