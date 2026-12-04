@@ -1,0 +1,3 @@
+politica,corr_lat_media_ms,corr_perda,tempo_ate_aplicar_medio_s,frac_regra_desatualizada,taxa_alarme_nao_detectado,taxa_falso_alarme,regressoes,regressoes_que_trocam_limiar,correcoes_fora_de_ordem,correcoes_descartadas
+chegada,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0045 ± 0.0015,0.0027 ± 0.0008,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000
+timestamp,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0045 ± 0.0015,0.0027 ± 0.0008,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000
